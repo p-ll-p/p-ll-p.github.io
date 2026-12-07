@@ -1,0 +1,133 @@
+{
+  "code": "513390",
+  "name": "纳指100ETF博时",
+  "asof": "2026-09-30",
+  "source": "天天基金 F10 持仓 + 东财行业 + 腾讯日线",
+  "top10_weight": 45.07,
+  "hhi": 234.7,
+  "sectors": [
+    {
+      "name": "海外/其他",
+      "weight": 45.07
+    }
+  ],
+  "breadth": {
+    "count": 0,
+    "above_ma20": null,
+    "above_ma60": null,
+    "weighted_above_ma20": null,
+    "weighted_above_ma60": null
+  },
+  "breadth_note": "仅统计有 A 股日线的前十大成分股；海外代码不参与 breadth。",
+  "shares": {
+    "date": "2026-09-30",
+    "shares": 22.03,
+    "prev_shares": 18.42,
+    "change": 3.61,
+    "change_pct": 19.6,
+    "assets": 50.48,
+    "unit": "亿份"
+  },
+  "holdings": [
+    {
+      "code": "NVDA",
+      "name": "英伟达",
+      "weight": 8.04,
+      "industry": "海外/其他",
+      "above_ma20": null,
+      "above_ma60": null,
+      "ret20": null,
+      "ret60": null
+    },
+    {
+      "code": "AAPL",
+      "name": "苹果",
+      "weight": 7.1,
+      "industry": "海外/其他",
+      "above_ma20": null,
+      "above_ma60": null,
+      "ret20": null,
+      "ret60": null
+    },
+    {
+      "code": "MSFT",
+      "name": "微软",
+      "weight": 5.56,
+      "industry": "海外/其他",
+      "above_ma20": null,
+      "above_ma60": null,
+      "ret20": null,
+      "ret60": null
+    },
+    {
+      "code": "MU",
+      "name": "美光科技",
+      "weight": 4.85,
+      "industry": "海外/其他",
+      "above_ma20": null,
+      "above_ma60": null,
+      "ret20": null,
+      "ret60": null
+    },
+    {
+      "code": "AMD",
+      "name": "超威半导体",
+      "weight": 4.03,
+      "industry": "海外/其他",
+      "above_ma20": null,
+      "above_ma60": null,
+      "ret20": null,
+      "ret60": null
+    },
+    {
+      "code": "AMZN",
+      "name": "亚马逊",
+      "weight": 3.92,
+      "industry": "海外/其他",
+      "above_ma20": null,
+      "above_ma60": null,
+      "ret20": null,
+      "ret60": null
+    },
+    {
+      "code": "META",
+      "name": "Meta Platforms Inc-A",
+      "weight": 3.15,
+      "industry": "海外/其他",
+      "above_ma20": null,
+      "above_ma60": null,
+      "ret20": null,
+      "ret60": null
+    },
+    {
+      "code": "GOOGL",
+      "name": "谷歌-A",
+      "weight": 2.95,
+      "industry": "海外/其他",
+      "above_ma20": null,
+      "above_ma60": null,
+      "ret20": null,
+      "ret60": null
+    },
+    {
+      "code": "GOOG",
+      "name": "谷歌-C",
+      "weight": 2.75,
+      "industry": "海外/其他",
+      "above_ma20": null,
+      "above_ma60": null,
+      "ret20": null,
+      "ret60": null
+    },
+    {
+      "code": "TSLA",
+      "name": "特斯拉",
+      "weight": 2.72,
+      "industry": "海外/其他",
+      "above_ma20": null,
+      "above_ma60": null,
+      "ret20": null,
+      "ret60": null
+    }
+  ]
+}

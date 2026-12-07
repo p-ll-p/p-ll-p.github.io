@@ -1,0 +1,20 @@
+{
+  "code": "513390",
+  "type": "ETF",
+  "name": "纳指100ETF博时",
+  "asof": "2026-12-04",
+  "price": 2.355,
+  "nav": 2.0694,
+  "premium": 13.8,
+  "market_cap": 66.09,
+  "fund_size": 50.48,
+  "manager": "博时基金",
+  "tracking_index": "纳斯达克100",
+  "tracking_error": 1.04,
+  "fee": null,
+  "dps_ttm": 0.0,
+  "dividend_yield_ttm": 0.0,
+  "financials": [],
+  "dividends": [],
+  "source": "腾讯行情 + 基金公开资料"
+}

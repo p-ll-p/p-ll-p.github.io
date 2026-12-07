@@ -1,0 +1,267 @@
+{
+  "code": "515080",
+  "asof": "2026-12-04",
+  "price": 1.536,
+  "generated_at": "2026-12-06 18:18:47",
+  "source": "chan.py (public, CSV, K_DAY)",
+  "counts": {
+    "bars": 1678,
+    "merged_klines": 1262,
+    "bi": 91,
+    "seg": 20,
+    "zs": 7,
+    "bsp": 53
+  },
+  "bsp": [
+    {
+      "date": "2026-11-25",
+      "is_buy": true,
+      "type": "2s",
+      "price": 1.535,
+      "is_sure": true,
+      "bi_start": "2026-11-04",
+      "bi_end": "2026-11-25"
+    },
+    {
+      "date": "2026-11-04",
+      "is_buy": false,
+      "type": "2s",
+      "price": 1.578,
+      "is_sure": true,
+      "bi_start": "2026-10-23",
+      "bi_end": "2026-11-04"
+    },
+    {
+      "date": "2026-10-23",
+      "is_buy": true,
+      "type": "2s",
+      "price": 1.524,
+      "is_sure": true,
+      "bi_start": "2026-10-14",
+      "bi_end": "2026-10-23"
+    },
+    {
+      "date": "2026-10-14",
+      "is_buy": false,
+      "type": "2s",
+      "price": 1.598,
+      "is_sure": true,
+      "bi_start": "2026-09-29",
+      "bi_end": "2026-10-14"
+    },
+    {
+      "date": "2026-09-29",
+      "is_buy": true,
+      "type": "2",
+      "price": 1.53,
+      "is_sure": true,
+      "bi_start": "2026-09-01",
+      "bi_end": "2026-09-29"
+    },
+    {
+      "date": "2026-09-01",
+      "is_buy": false,
+      "type": "2s",
+      "price": 1.605,
+      "is_sure": true,
+      "bi_start": "2026-06-29",
+      "bi_end": "2026-09-01"
+    },
+    {
+      "date": "2026-06-29",
+      "is_buy": true,
+      "type": "1p",
+      "price": 1.421,
+      "is_sure": true,
+      "bi_start": "2026-04-30",
+      "bi_end": "2026-06-29"
+    },
+    {
+      "date": "2026-04-30",
+      "is_buy": false,
+      "type": "2",
+      "price": 1.601,
+      "is_sure": true,
+      "bi_start": "2026-03-23",
+      "bi_end": "2026-04-30"
+    },
+    {
+      "date": "2026-03-03",
+      "is_buy": false,
+      "type": "1p",
+      "price": 1.626,
+      "is_sure": true,
+      "bi_start": "2025-12-17",
+      "bi_end": "2026-03-03"
+    },
+    {
+      "date": "2025-12-17",
+      "is_buy": true,
+      "type": "2",
+      "price": 1.478,
+      "is_sure": true,
+      "bi_start": "2025-11-14",
+      "bi_end": "2025-12-17"
+    },
+    {
+      "date": "2025-09-23",
+      "is_buy": true,
+      "type": "1p",
+      "price": 1.474,
+      "is_sure": true,
+      "bi_start": "2025-08-26",
+      "bi_end": "2025-09-23"
+    },
+    {
+      "date": "2025-08-26",
+      "is_buy": false,
+      "type": "2",
+      "price": 1.523,
+      "is_sure": true,
+      "bi_start": "2025-08-04",
+      "bi_end": "2025-08-26"
+    },
+    {
+      "date": "2025-07-23",
+      "is_buy": false,
+      "type": "1",
+      "price": 1.521,
+      "is_sure": true,
+      "bi_start": "2025-02-25",
+      "bi_end": "2025-07-23"
+    },
+    {
+      "date": "2025-02-25",
+      "is_buy": true,
+      "type": "2s",
+      "price": 1.353,
+      "is_sure": true,
+      "bi_start": "2025-01-27",
+      "bi_end": "2025-02-25"
+    },
+    {
+      "date": "2025-01-13",
+      "is_buy": true,
+      "type": "2s",
+      "price": 1.344,
+      "is_sure": true,
+      "bi_start": "2024-12-10",
+      "bi_end": "2025-01-13"
+    },
+    {
+      "date": "2024-11-27",
+      "is_buy": true,
+      "type": "2s",
+      "price": 1.391,
+      "is_sure": true,
+      "bi_start": "2024-11-08",
+      "bi_end": "2024-11-27"
+    },
+    {
+      "date": "2024-10-31",
+      "is_buy": true,
+      "type": "2",
+      "price": 1.373,
+      "is_sure": true,
+      "bi_start": "2024-10-08",
+      "bi_end": "2024-10-31"
+    },
+    {
+      "date": "2024-09-12",
+      "is_buy": true,
+      "type": "1p",
+      "price": 1.203,
+      "is_sure": true,
+      "bi_start": "2024-07-02",
+      "bi_end": "2024-09-12"
+    },
+    {
+      "date": "2024-07-02",
+      "is_buy": false,
+      "type": "2",
+      "price": 1.383,
+      "is_sure": true,
+      "bi_start": "2024-06-24",
+      "bi_end": "2024-07-02"
+    },
+    {
+      "date": "2024-05-22",
+      "is_buy": false,
+      "type": "1",
+      "price": 1.426,
+      "is_sure": true,
+      "bi_start": "2024-04-29",
+      "bi_end": "2024-05-22"
+    }
+  ],
+  "latest_bsp": {
+    "date": "2026-11-25",
+    "is_buy": true,
+    "type": "2s",
+    "price": 1.535,
+    "is_sure": true,
+    "bi_start": "2026-11-04",
+    "bi_end": "2026-11-25"
+  },
+  "latest_confirmed_bsp": {
+    "date": "2026-11-25",
+    "is_buy": true,
+    "type": "2s",
+    "price": 1.535,
+    "is_sure": true,
+    "bi_start": "2026-11-04",
+    "bi_end": "2026-11-25"
+  },
+  "zs": [
+    {
+      "low": 1.308,
+      "high": 1.357,
+      "mid": 1.3325,
+      "begin": "2024-02-23",
+      "end": "2024-04-29",
+      "is_sure": true,
+      "bi_begin": 58,
+      "bi_end": 62
+    },
+    {
+      "low": 1.359,
+      "high": 1.452,
+      "mid": 1.4055,
+      "begin": "2024-10-08",
+      "end": "2025-02-25",
+      "is_sure": true,
+      "bi_begin": 68,
+      "bi_end": 74
+    },
+    {
+      "low": 1.518,
+      "high": 1.606,
+      "mid": 1.562,
+      "begin": "2026-09-01",
+      "end": "2026-10-23",
+      "is_sure": false,
+      "bi_begin": 86,
+      "bi_end": 88
+    }
+  ],
+  "last_zs": {
+    "low": 1.518,
+    "high": 1.606,
+    "mid": 1.562,
+    "begin": "2026-09-01",
+    "end": "2026-10-23",
+    "is_sure": false,
+    "bi_begin": 86,
+    "bi_end": 88
+  },
+  "position": "inside",
+  "last_bi": {
+    "direction": "down",
+    "is_sure": true,
+    "start": "2026-11-04",
+    "end": "2026-11-25",
+    "begin_price": 1.593,
+    "end_price": 1.53
+  },
+  "disclaimer": "缠论买卖点会随新K线重绘；仅 is_sure=true 可作参考，不构成投资建议。"
+}

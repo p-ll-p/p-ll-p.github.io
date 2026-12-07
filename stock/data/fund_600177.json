@@ -1,0 +1,137 @@
+{
+  "code": "600177",
+  "type": "stock",
+  "name": "雅戈尔",
+  "asof": "2026-12-04",
+  "price": 9.32,
+  "pe": 13.55,
+  "pb": 1.0,
+  "market_cap": 430.9,
+  "dps_ttm": 0.48,
+  "dividend_yield_ttm": 5.15,
+  "financials": [
+    {
+      "period": "2026-09-30",
+      "revenue": 71.58,
+      "revenue_yoy": 5.62,
+      "profit": 30.81,
+      "profit_yoy": 31.17,
+      "eps": 0.67,
+      "roe": 7.18,
+      "gross_margin": 51.1597001619
+    },
+    {
+      "period": "2026-06-30",
+      "revenue": 51.49,
+      "revenue_yoy": 0.73,
+      "profit": 21.23,
+      "profit_yoy": 23.79,
+      "eps": 0.47,
+      "roe": 5,
+      "gross_margin": 51.7455466047
+    },
+    {
+      "period": "2026-03-31",
+      "revenue": 28.82,
+      "revenue_yoy": 3.1,
+      "profit": 9.22,
+      "profit_yoy": 14.73,
+      "eps": 0.2,
+      "roe": 2.17,
+      "gross_margin": 52.056935722
+    },
+    {
+      "period": "2025-12-31",
+      "revenue": 115.82,
+      "revenue_yoy": -18.37,
+      "profit": 24.47,
+      "profit_yoy": -11.57,
+      "eps": 0.53,
+      "roe": 5.75,
+      "gross_margin": 45.9045569835
+    },
+    {
+      "period": "2025-09-30",
+      "revenue": 67.77,
+      "revenue_yoy": -19.32,
+      "profit": 23.49,
+      "profit_yoy": -6.48,
+      "eps": 0.51,
+      "roe": 5.58,
+      "gross_margin": 51.9681220071
+    },
+    {
+      "period": "2025-06-30",
+      "revenue": 51.11,
+      "revenue_yoy": -10.5,
+      "profit": 17.15,
+      "profit_yoy": -8.04,
+      "eps": 0.37,
+      "roe": 4.08,
+      "gross_margin": 51.2878006953
+    },
+    {
+      "period": "2025-03-31",
+      "revenue": 27.95,
+      "revenue_yoy": -15.6,
+      "profit": 8.03,
+      "profit_yoy": -13.33,
+      "eps": 0.17,
+      "roe": 1.95,
+      "gross_margin": 50.9351232816
+    },
+    {
+      "period": "2024-12-31",
+      "revenue": 141.88,
+      "revenue_yoy": 3.19,
+      "profit": 27.67,
+      "profit_yoy": -19.41,
+      "eps": 0.6,
+      "roe": 6.83,
+      "gross_margin": 39.793334302
+    }
+  ],
+  "dividends": [
+    {
+      "date": "2026-09-18",
+      "dps": 0.2,
+      "plan": "10派2.00元(含税,扣税后1.80元)"
+    },
+    {
+      "date": "2026-06-05",
+      "dps": 0.2,
+      "plan": "10派2.00元(含税,扣税后1.80元)"
+    },
+    {
+      "date": "2026-03-27",
+      "dps": 0.08,
+      "plan": "10派0.80元(含税,扣税后0.72元)"
+    },
+    {
+      "date": "2025-12-04",
+      "dps": 0.08,
+      "plan": "10派0.80元(含税,扣税后0.72元)"
+    },
+    {
+      "date": "2025-09-12",
+      "dps": 0.08,
+      "plan": "10派0.80元(含税,扣税后0.72元)"
+    },
+    {
+      "date": "2025-06-06",
+      "dps": 0.2,
+      "plan": "10派2.00元(含税,扣税后1.80元)"
+    },
+    {
+      "date": "2025-03-03",
+      "dps": 0.1,
+      "plan": "10派1.00元(含税,扣税后0.90元)"
+    },
+    {
+      "date": "2024-12-04",
+      "dps": 0.1,
+      "plan": "10派1.00元(含税,扣税后0.90元)"
+    }
+  ],
+  "source": "腾讯行情 + 东财财报/分红"
+}

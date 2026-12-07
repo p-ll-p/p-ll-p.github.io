@@ -1,0 +1,145 @@
+{
+  "code": "510880",
+  "name": "红利ETF华泰柏瑞",
+  "asof": "2026-09-30",
+  "source": "天天基金 F10 持仓 + 东财行业 + 腾讯日线",
+  "top10_weight": 32.54,
+  "hhi": 111.4,
+  "sectors": [
+    {
+      "name": "煤炭",
+      "weight": 17.32
+    },
+    {
+      "name": "航运港口",
+      "weight": 8.7
+    },
+    {
+      "name": "能源",
+      "weight": 3.79
+    },
+    {
+      "name": "有色金属",
+      "weight": 2.73
+    }
+  ],
+  "breadth": {
+    "count": 10,
+    "above_ma20": 20.0,
+    "above_ma60": 30.0,
+    "weighted_above_ma20": 26.7,
+    "weighted_above_ma60": 35.0
+  },
+  "breadth_note": "仅统计有 A 股日线的前十大成分股；海外代码不参与 breadth。",
+  "shares": {
+    "date": "2026-09-30",
+    "shares": 56.01,
+    "prev_shares": 76.54,
+    "change": -20.53,
+    "change_pct": -26.82,
+    "assets": 188.56,
+    "unit": "亿份"
+  },
+  "holdings": [
+    {
+      "code": "601919",
+      "name": "中远海控",
+      "weight": 5.21,
+      "industry": "航运港口",
+      "above_ma20": true,
+      "above_ma60": true,
+      "ret20": 2.58,
+      "ret60": 11.03
+    },
+    {
+      "code": "600256",
+      "name": "广汇能源",
+      "weight": 3.79,
+      "industry": "能源",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -4.6,
+      "ret60": -3.31
+    },
+    {
+      "code": "603565",
+      "name": "中谷物流",
+      "weight": 3.49,
+      "industry": "航运港口",
+      "above_ma20": true,
+      "above_ma60": true,
+      "ret20": 3.25,
+      "ret60": 3.99
+    },
+    {
+      "code": "600188",
+      "name": "兖矿能源",
+      "weight": 3.14,
+      "industry": "煤炭",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -5.13,
+      "ret60": -26.22
+    },
+    {
+      "code": "600546",
+      "name": "山煤国际",
+      "weight": 3.09,
+      "industry": "煤炭",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -6.05,
+      "ret60": -21.49
+    },
+    {
+      "code": "601699",
+      "name": "潞安环能",
+      "weight": 3.04,
+      "industry": "煤炭",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -8.79,
+      "ret60": -25.67
+    },
+    {
+      "code": "601168",
+      "name": "西部矿业",
+      "weight": 2.73,
+      "industry": "有色金属",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -10.41,
+      "ret60": -38.27
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "weight": 2.7,
+      "industry": "煤炭",
+      "above_ma20": false,
+      "above_ma60": true,
+      "ret20": 5.34,
+      "ret60": 4.0
+    },
+    {
+      "code": "600985",
+      "name": "淮北矿业",
+      "weight": 2.68,
+      "industry": "煤炭",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -0.85,
+      "ret60": -18.27
+    },
+    {
+      "code": "601666",
+      "name": "平煤股份",
+      "weight": 2.67,
+      "industry": "煤炭",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -6.71,
+      "ret60": -22.92
+    }
+  ]
+}

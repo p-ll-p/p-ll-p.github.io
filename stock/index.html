@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="个人用 515080 / 600177 日线指标、技术评分与 70/30 核心-卫星信号。">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>红利量化助手</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="eyebrow">PERSONAL QUANT</div>
+      <h1>红利量化助手</h1>
+    </div>
+    <div class="top-actions">
+      <button id="installBtn" class="ghost hidden" type="button">安装</button>
+      <button id="refreshBtn" class="icon-btn" type="button" aria-label="刷新数据">↻</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <div class="statusbar">
+      <span id="dataTime">正在读取数据…</span>
+      <span id="netState" class="pill">—</span>
+    </div>
+    <div id="content">
+      <div class="card skeleton">
+        <div class="sk-line"></div>
+        <div class="sk-line short"></div>
+        <div class="sk-line"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>数据：腾讯前复权日线（最多 640 根），收盘后更新。仅个人研究，不构成投资建议。</p>
+    <p>策略：70% 核心长期持有 + 30% 卫星 RSI6（&lt;20 买 / &gt;70 卖）。不推送、不自动交易。</p>
+  </footer>
+
+  <script src="indicators.js?v=2"></script>
+  <script src="app.js?v=14"></script>
+</body>
+</html>

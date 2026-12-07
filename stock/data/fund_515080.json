@@ -1,0 +1,20 @@
+{
+  "code": "515080",
+  "type": "ETF",
+  "name": "中证红利ETF招商",
+  "asof": "2026-12-04",
+  "price": 1.536,
+  "nav": 1.5366,
+  "premium": -0.04,
+  "market_cap": 114.23,
+  "fund_size": 112.68,
+  "manager": "招商基金",
+  "tracking_index": "中证红利",
+  "tracking_error": 0.7,
+  "fee": "0.20% + 0.10%",
+  "dps_ttm": 0.07,
+  "dividend_yield_ttm": 4.56,
+  "financials": [],
+  "dividends": [],
+  "source": "腾讯行情 + 基金公开资料"
+}

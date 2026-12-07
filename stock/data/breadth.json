@@ -1,0 +1,139 @@
+{
+  "asof": "2026-12-04",
+  "coverage": 5581,
+  "up": 460,
+  "down": 5095,
+  "flat": 26,
+  "up_ratio": 8.2,
+  "limit_up_approx": 46,
+  "limit_down_approx": 123,
+  "median_pct": -4.33,
+  "avg_pct": -4.02,
+  "total_amount_yi": 20397.26,
+  "median_turnover": 2.29,
+  "top_gainers": [
+    {
+      "code": "688709",
+      "name": "成都华微",
+      "pct": 20.02,
+      "amount_yi": 5.29
+    },
+    {
+      "code": "688489",
+      "name": "三未信安",
+      "pct": 20.0,
+      "amount_yi": 12.97
+    },
+    {
+      "code": "688656",
+      "name": "浩欧博",
+      "pct": 20.0,
+      "amount_yi": 2.36
+    },
+    {
+      "code": "300366",
+      "name": "创意信息",
+      "pct": 20.0,
+      "amount_yi": 14.24
+    },
+    {
+      "code": "688081",
+      "name": "兴图新科",
+      "pct": 19.98,
+      "amount_yi": 1.38
+    },
+    {
+      "code": "300963",
+      "name": "中洲特材",
+      "pct": 15.02,
+      "amount_yi": 4.65
+    },
+    {
+      "code": "301421",
+      "name": "波长光电",
+      "pct": 11.62,
+      "amount_yi": 13.64
+    },
+    {
+      "code": "920092",
+      "name": "汉鑫科技",
+      "pct": 11.45,
+      "amount_yi": 4.44
+    },
+    {
+      "code": "301209",
+      "name": "联合化学",
+      "pct": 10.48,
+      "amount_yi": 11.9
+    },
+    {
+      "code": "002086",
+      "name": "东方海洋",
+      "pct": 10.09,
+      "amount_yi": 24.99
+    }
+  ],
+  "top_losers": [
+    {
+      "code": "300044",
+      "name": "*ST赛为",
+      "pct": -18.41,
+      "amount_yi": 2.67
+    },
+    {
+      "code": "688268",
+      "name": "华特气体",
+      "pct": -17.77,
+      "amount_yi": 17.11
+    },
+    {
+      "code": "300530",
+      "name": "领湃科技",
+      "pct": -15.95,
+      "amount_yi": 5.0
+    },
+    {
+      "code": "688146",
+      "name": "中船特气",
+      "pct": -15.59,
+      "amount_yi": 52.25
+    },
+    {
+      "code": "688603",
+      "name": "天承科技",
+      "pct": -15.06,
+      "amount_yi": 10.47
+    },
+    {
+      "code": "920304",
+      "name": "迪尔化工",
+      "pct": -14.68,
+      "amount_yi": 1.17
+    },
+    {
+      "code": "301190",
+      "name": "善水科技",
+      "pct": -14.61,
+      "amount_yi": 8.41
+    },
+    {
+      "code": "300943",
+      "name": "春晖智控",
+      "pct": -14.12,
+      "amount_yi": 7.03
+    },
+    {
+      "code": "301314",
+      "name": "科瑞思",
+      "pct": -13.67,
+      "amount_yi": 1.57
+    },
+    {
+      "code": "301513",
+      "name": "尚水智能",
+      "pct": -13.37,
+      "amount_yi": 3.02
+    }
+  ],
+  "source": "新浪财经全 A 快照；涨跌停为近似值（ST 5%、创业板/科创板 20%、其余 10%）"
+}

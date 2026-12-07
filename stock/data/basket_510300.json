@@ -1,0 +1,165 @@
+{
+  "code": "510300",
+  "name": "沪深300ETF华泰柏瑞",
+  "asof": "2026-09-30",
+  "source": "天天基金 F10 持仓 + 东财行业 + 腾讯日线",
+  "top10_weight": 22.51,
+  "hhi": 55.6,
+  "sectors": [
+    {
+      "name": "通信",
+      "weight": 5.69
+    },
+    {
+      "name": "食品饮料",
+      "weight": 3.09
+    },
+    {
+      "name": "新能源",
+      "weight": 3.03
+    },
+    {
+      "name": "保险",
+      "weight": 2.23
+    },
+    {
+      "name": "银行",
+      "weight": 2.01
+    },
+    {
+      "name": "有色金属",
+      "weight": 1.93
+    },
+    {
+      "name": "医药",
+      "weight": 1.63
+    },
+    {
+      "name": "家用电器",
+      "weight": 1.53
+    },
+    {
+      "name": "公用事业",
+      "weight": 1.37
+    }
+  ],
+  "breadth": {
+    "count": 10,
+    "above_ma20": 60.0,
+    "above_ma60": 50.0,
+    "weighted_above_ma20": 53.2,
+    "weighted_above_ma60": 43.8
+  },
+  "breadth_note": "仅统计有 A 股日线的前十大成分股；海外代码不参与 breadth。",
+  "shares": {
+    "date": "2026-09-30",
+    "shares": 241.2,
+    "prev_shares": 189.15,
+    "change": 52.05,
+    "change_pct": 27.52,
+    "assets": 1068.79,
+    "unit": "亿份"
+  },
+  "holdings": [
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weight": 3.56,
+      "industry": "通信",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -1.79,
+      "ret60": -45.8
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "weight": 3.09,
+      "industry": "食品饮料",
+      "above_ma20": true,
+      "above_ma60": true,
+      "ret20": 4.13,
+      "ret60": 16.48
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weight": 3.03,
+      "industry": "新能源",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -19.35,
+      "ret60": -41.34
+    },
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "weight": 2.23,
+      "industry": "保险",
+      "above_ma20": true,
+      "above_ma60": true,
+      "ret20": 1.16,
+      "ret60": -3.31
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "weight": 2.13,
+      "industry": "通信",
+      "above_ma20": true,
+      "above_ma60": false,
+      "ret20": 14.18,
+      "ret60": -48.93
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "weight": 2.01,
+      "industry": "银行",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -1.63,
+      "ret60": 2.7
+    },
+    {
+      "code": "601899",
+      "name": "紫金矿业",
+      "weight": 1.93,
+      "industry": "有色金属",
+      "above_ma20": false,
+      "above_ma60": false,
+      "ret20": -14.96,
+      "ret60": -27.8
+    },
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "weight": 1.63,
+      "industry": "医药",
+      "above_ma20": true,
+      "above_ma60": true,
+      "ret20": 3.64,
+      "ret60": -2.41
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weight": 1.53,
+      "industry": "家用电器",
+      "above_ma20": true,
+      "above_ma60": true,
+      "ret20": 4.99,
+      "ret60": 7.83
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "weight": 1.37,
+      "industry": "公用事业",
+      "above_ma20": true,
+      "above_ma60": true,
+      "ret20": 4.15,
+      "ret60": 9.53
+    }
+  ]
+}
