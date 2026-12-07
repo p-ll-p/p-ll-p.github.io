@@ -33,10 +33,20 @@ python -m http.server 8000
 - **GitHub Pages**：把 `mobile/` 放进仓库，Settings → Pages 选择目录；
 - **Netlify / Vercel**：拖拽部署。
 
-当前 Worker：
+当前可用地址：
 
 ```text
+GitHub Pages（手机推荐）：
+https://p-ll-p.github.io/stock/
+
+Cloudflare Worker（保留备用）：
 https://orange-violet-4e60.804343997.workers.dev/
+```
+
+GitHub Pages 更新：
+
+```bat
+tools\deploy_pages.bat
 ```
 
 部署后用手机 Chrome 打开网址，菜单 → **添加到主屏幕**，就像 App 一样。
